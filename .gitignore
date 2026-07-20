@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+env/
+.venv/
+
+# Project runtime data (personal / generated - should not be committed)
+database/*.db
+reports/*.txt
+reports/*.csv
+reports/*.pdf
+logs/*.log
+logs/*.log.*
+config.json
+
+# Keep the folder structure but ignore its generated contents
+!database/.gitkeep
+!reports/.gitkeep
+!logs/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
